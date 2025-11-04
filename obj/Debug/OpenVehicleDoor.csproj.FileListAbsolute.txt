@@ -1,0 +1,8 @@
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\bin\Debug\OpenVehicleDoor.dll
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\bin\Debug\OpenVehicleDoor.pdb
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\bin\Debug\ScriptHookVDotNet2.dll
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\obj\Debug\OpenVehicleDoor.csproj.AssemblyReference.cache
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\obj\Debug\OpenVehicleDoor.csproj.CoreCompileInputs.cache
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\obj\Debug\OpenVehi.2076A5F4.Up2Date
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\obj\Debug\OpenVehicleDoor.dll
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\obj\Debug\OpenVehicleDoor.pdb
