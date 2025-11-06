@@ -6,3 +6,10 @@ C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectT
 C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\obj\Debug\OpenVehi.2076A5F4.Up2Date
 C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\obj\Debug\OpenVehicleDoor.dll
 C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\OpenVehicleDoor\obj\Debug\OpenVehicleDoor.pdb
+C:\Users\Chris-No Internet\Desktop\OpenVehicleDoor-main\bin\Debug\OpenVehicleDoor.dll
+C:\Users\Chris-No Internet\Desktop\OpenVehicleDoor-main\bin\Debug\OpenVehicleDoor.pdb
+C:\Users\Chris-No Internet\Desktop\OpenVehicleDoor-main\obj\Debug\OpenVehicleDoor.csproj.AssemblyReference.cache
+C:\Users\Chris-No Internet\Desktop\OpenVehicleDoor-main\obj\Debug\OpenVehicleDoor.csproj.CoreCompileInputs.cache
+C:\Users\Chris-No Internet\Desktop\OpenVehicleDoor-main\obj\Debug\OpenVehi.2076A5F4.Up2Date
+C:\Users\Chris-No Internet\Desktop\OpenVehicleDoor-main\obj\Debug\OpenVehicleDoor.dll
+C:\Users\Chris-No Internet\Desktop\OpenVehicleDoor-main\obj\Debug\OpenVehicleDoor.pdb
